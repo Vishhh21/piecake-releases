@@ -1,0 +1,21 @@
+{
+ "name": "Piecake",
+ "short_name": "Piecake",
+ "description": "Free Windows app: copy text or drop a photo, tap a slice, get a PDF, Excel, Word, image or text file. Works offline \u2013 your files never leave your PC.",
+ "start_url": "./",
+ "display": "standalone",
+ "background_color": "#ffffff",
+ "theme_color": "#15171c",
+ "icons": [
+  {
+   "src": "apple-touch-icon.png",
+   "sizes": "180x180",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
