@@ -10,7 +10,7 @@
 - Privacy: 100% local processing; only checks online for updates; removes photo location data
 - Shortcut: Ctrl + Shift + Q to snip part of the screen
 - Download: https://github.com/Vishhh21/piecake-releases/releases/latest/download/Piecake-Setup-1.0.0.exe
-- Website: https://vishhh21.github.io/piecake-releases/
+- Website: https://piecake.app/
 
 ## How it works
 1. Copy or drop – copy anything or drop a file on the Piecake icon (or snip with Ctrl + Shift + Q).

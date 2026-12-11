@@ -21,4 +21,4 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://vishhh21.github.io/piecake-releases/sitemap.xml
+Sitemap: https://piecake.app/sitemap.xml
