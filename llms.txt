@@ -26,5 +26,5 @@ Common questions:
 
 ## Download
 
-- [Download Piecake for Windows](https://github.com/Vishhh21/piecake-releases/releases/latest/download/Piecake-Setup-1.0.0.exe): free installer (.exe), updates itself
+- [Download Piecake for Windows](https://github.com/Vishhh21/piecake-releases/releases/download/v1.0.1/Piecake-Setup-1.0.1.exe): free installer (.exe), updates itself
 - [All versions and release notes](https://github.com/Vishhh21/piecake-releases/releases): changelog for every release
