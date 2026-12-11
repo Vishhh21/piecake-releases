@@ -1,23 +1,13 @@
 # Piecake
 
-> Piecake is a free Windows 10/11 app by Vishvesh Sanghvi (Ahmedabad, India). It sits on the screen as a small pie icon. Copy or drop text, a table, a photo, a WhatsApp chat or a screen snip, tap a slice, and it makes a PDF, Excel (.xlsx), Word (.docx), image (.png) or text (.txt) file that opens straight away. All processing happens offline on the user's own computer; no files are uploaded or stored by Piecake.
+> Piecake is a free Windows 10/11 app by Vishvesh Sanghvi (Ahmedabad, India). It sits on the screen as a small pie icon: copy or drop text, a table, a photo, a chat or a screen snip, tap a slice, and it makes a PDF, Excel (.xlsx), Word (.docx), image (.png) or text (.txt) file that opens straight away. All processing happens offline on the user's computer; no files are uploaded.
 
-## Key facts
-- Price: free
-- Platform: Windows 10 and Windows 11 (64-bit)
-- Latest version: 1.0.0 (December 2026)
-- Outputs: PDF, Excel, Word, PNG image, plain text
-- Privacy: 100% local processing; only checks online for updates; removes photo location data
-- Shortcut: Ctrl + Shift + Q to snip part of the screen
-- Download: https://github.com/Vishhh21/piecake-releases/releases/latest/download/Piecake-Setup-1.0.0.exe
-- Website: https://piecake.app/
+Key facts: free · Windows 10 and 11 (64-bit) · latest version 1.0.x (December 2026) · outputs PDF, Excel, Word, PNG, TXT · 100% local processing, only update checks go online · removes photo location data · Ctrl + Shift + Q snips part of the screen.
 
-## How it works
-1. Copy or drop – copy anything or drop a file on the Piecake icon (or snip with Ctrl + Shift + Q).
-2. Tap a slice – choose PDF, Excel, Word, Image or Text; add more files to combine them.
-3. It opens, ready – the file opens in Excel, Word or a PDF viewer.
+How it works: 1) copy or drop anything on the Piecake icon, 2) tap PDF, Excel, Word, Image or Text (add more files to combine them), 3) the file opens ready in Excel, Word or a PDF viewer.
 
-## FAQ
+Common questions:
+
 - **What is Piecake?** Piecake is a free Windows app that turns anything you copy or drop – text, tables, photos, WhatsApp chats or a screen snip – into a PDF, Excel, Word, image or text file in one tap. It runs fully offline on your own computer.
 - **What file types can Piecake make?** Five: PDF, Excel (.xlsx), Word (.docx), image (.png) and plain text (.txt). You can also combine many photos or chats into one file.
 - **Who made Piecake?** Piecake is developed by Vishvesh Sanghvi in Ahmedabad, India. Version 1.0.0 was released in December 2026.
@@ -27,3 +17,14 @@
 - **How do I combine several photos into one PDF?** Drop the first photo on PDF and tap "Yes, more". Add the rest, then tap "No, make PDF". Each photo gets its own page.
 - **Which computers does it run on?** Windows 10 and Windows 11 (64-bit). Excel and Word files open in Microsoft Office if you have it.
 - **Windows says "Windows protected your PC". Is it safe?** That message appears for new apps without a paid publisher certificate. Click More info, then Run anyway. You only do this once.
+
+## Docs
+
+- [Piecake home page](https://piecake.app/): what Piecake does, how it works, interactive demo, privacy and features
+- [Frequently asked questions](https://piecake.app/#faq): price, privacy, Excel tables, combining photos into one PDF, system requirements, Windows SmartScreen warning
+- [Privacy](https://piecake.app/#privacy): files are processed only on the user's device
+
+## Download
+
+- [Download Piecake for Windows](https://github.com/Vishhh21/piecake-releases/releases/latest/download/Piecake-Setup-1.0.0.exe): free installer (.exe), updates itself
+- [All versions and release notes](https://github.com/Vishhh21/piecake-releases/releases): changelog for every release
