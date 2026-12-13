@@ -4,6 +4,8 @@
 
 Key facts: free · Windows 10 and 11 (64-bit) · latest version 1.0.x (December 2026) · outputs PDF, Excel, Word, PNG, TXT · 100% local processing, only update checks go online · removes photo location data · Ctrl + Shift + Q snips part of the screen.
 
+New in 1.0.2: PDF input (PDF to Word, Excel, text or image; merge several PDFs into one; scanned PDFs are read like photos) · photos and screenshots read into Excel, Word or text offline (OCR) · shrink a photo under 20/50/100 KB for online forms · Ctrl + Alt + Space opens Piecake · Send feedback in the menu.
+
 How it works: 1) copy or drop anything on the Piecake icon, 2) tap PDF, Excel, Word, Image or Text (add more files to combine them), 3) the file opens ready in Excel, Word or a PDF viewer.
 
 Common questions:
@@ -26,5 +28,5 @@ Common questions:
 
 ## Download
 
-- [Download Piecake for Windows](https://github.com/Vishhh21/piecake-releases/releases/download/v1.0.1/Piecake-Setup-1.0.1.exe): free installer (.exe), updates itself
+- [Download Piecake for Windows](https://github.com/Vishhh21/piecake-releases/releases/latest/download/Piecake-Setup.exe): free installer (.exe), updates itself
 - [All versions and release notes](https://github.com/Vishhh21/piecake-releases/releases): changelog for every release
