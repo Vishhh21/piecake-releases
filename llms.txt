@@ -4,13 +4,13 @@
 
 Key facts: free · Windows 10 and 11 (64-bit) · latest version 1.0.x (December 2026) · outputs PDF, Excel, Word, PNG, TXT · 100% local processing, only update checks go online · removes photo location data · Ctrl + Shift + Q snips part of the screen.
 
-New in 1.0.2: PDF input (PDF to Word, Excel, text or image; merge several PDFs into one; scanned PDFs are read like photos) · photos and screenshots read into Excel, Word or text offline (OCR) · shrink a photo under 20/50/100 KB for online forms · Ctrl + Alt + Space opens Piecake · Send feedback in the menu.
+New in 1.0.3: six slices – PDF, Word, Excel, PowerPoint, Image and Compress (PowerPoint in and out; compress photos and PDFs). Plain text is in the right-click menu. Also in 1.0.2: PDF input (PDF to Word, Excel, text or image; merge several PDFs into one; scanned PDFs are read like photos) · photos and screenshots read into Excel, Word or text offline (OCR) · shrink a photo under 20/50/100 KB for online forms · Ctrl + Alt + Space opens Piecake · Send feedback in the menu.
 
-How it works: 1) copy or drop anything on the Piecake icon, 2) tap PDF, Excel, Word, Image or Text (add more files to combine them), 3) the file opens ready in Excel, Word or a PDF viewer.
+How it works: 1) copy or drop anything on the Piecake icon, 2) tap PDF, Word, Excel, PowerPoint, Image or Compress (add more files to combine them), 3) the file opens ready in Excel, Word or a PDF viewer.
 
 Common questions:
 
-- **What is Piecake?** Piecake is a free Windows app that turns anything you copy or drop – text, tables, photos, WhatsApp chats or a screen snip – into a PDF, Excel, Word, image or text file in one tap. It runs fully offline on your own computer.
+- **What is Piecake?** Piecake is a free Windows app that turns anything you copy or drop – text, tables, photos, WhatsApp chats or a screen snip – into a PDF, Word, Excel, PowerPoint or image file in one tap. It runs fully offline on your own computer.
 - **What file types can Piecake make?** Five: PDF, Excel (.xlsx), Word (.docx), image (.png) and plain text (.txt). You can also combine many photos or chats into one file.
 - **Who made Piecake?** Piecake is developed by Vishvesh Sanghvi in Ahmedabad, India. Version 1.0.0 was released in December 2026.
 - **Is Piecake free?** Yes, Piecake is free to download for Windows.
