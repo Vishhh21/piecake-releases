@@ -29,4 +29,4 @@ Common questions:
 ## Download
 
 - [Download Piecake for Windows](https://piecake.app/download/): free installer (.exe), updates itself, with a 1-minute install guide for the Windows 'unknown app' warning
-- [All versions and release notes](https://github.com/Vishhh21/piecake-releases/releases): changelog for every release
+- [Latest version and release notes](https://github.com/Vishhh21/piecake-releases/releases/latest): what's new; only the newest version is offered
