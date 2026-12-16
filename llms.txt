@@ -20,6 +20,16 @@ Common questions:
 - **Which computers does it run on?** Windows 10 and Windows 11 (64-bit). Excel and Word files open in Microsoft Office if you have it.
 - **Windows says "Windows protected your PC". Is it safe?** That message appears for new apps without a paid publisher certificate. Click More info, then Run anyway. You only do this once.
 
+## Guides (answer-first how-tos)
+- [How to convert JPG to PDF offline](https://piecake.app/guides/jpg-to-pdf-offline/): Turn one or many photos into a PDF on Windows without uploading them anywhere. Free, no account, about 3 seconds with Piecake.
+- [How to turn a screenshot of a table into Excel](https://piecake.app/guides/screenshot-to-excel/): Snip a table from anywhere and get real Excel rows and columns. Piecake reads the text on your PC: free, offline, no upload.
+- [How to reduce a photo to 20 KB or 50 KB for online forms](https://piecake.app/guides/photo-size-for-online-forms/): Make your photo or signature small enough for SSC, bank, college and other online forms. Free, offline, in one tap with Piecake.
+- [How to compress a PDF without uploading it](https://piecake.app/guides/compress-pdf-offline/): Make a big PDF small enough to email or upload, on your own PC. Free and offline with Piecake's Compress slice.
+- [How to convert a PDF to Word without uploading it](https://piecake.app/guides/pdf-to-word-offline/): Turn a PDF into an editable Word document on your own PC. Tables stay tables. Free and offline with Piecake.
+- [How to merge PDFs into one file offline](https://piecake.app/guides/merge-pdf-offline/): Join several PDFs (and photos) into one PDF on your own PC, in order. Free, offline, no account with Piecake.
+- [How to convert PowerPoint (PPT) to PDF offline](https://piecake.app/guides/ppt-to-pdf-offline/): Turn a .pptx presentation into a PDF on your own PC, one slide per page. Or turn notes and photos into slides. Free with Piecake.
+- [An offline alternative to iLovePDF and Smallpdf](https://piecake.app/guides/ilovepdf-alternative-offline/): Want PDF, Word, Excel and photo tools without uploading your files? Piecake works offline on Windows, free, with one tap.
+
 ## Docs
 
 - [Piecake home page](https://piecake.app/): what Piecake does, how it works, interactive demo, privacy and features
